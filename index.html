@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#062b20">
+    <title>Magnifiers | Multipurpose Cooperative Society</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/background-removed.png">
+</head>
+
+<body>
+    <div class="preloader" id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">MAGNIFIERS<span>.</span></div>
+            <div class="loader-ring"></div>
+            <p>BUILDING FINANCIAL STRENGTH</p>
+            <div class="loader-progress">
+                <div id="loaderProgress"></div>
+            </div>
+            <small>PLEASE WAIT...</small>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <a href="#home" class="logo">MAGNIFIERS<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#membership">Membership</a>
+            <a href="#contact">Contact</a>
+            <a href="member.html" class="nav-login">Member Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-slides">
+
+                <article class="hero-slide active">
+                    <div class="hero-content">
+                        <span class="eyebrow">WELCOME TO MAGNIFIERUYOMPCSL</span>
+                        <h1>Building Financial Strength. <span>Growing Together.</span></h1>
+                        <p>We empower members through savings, accessible loans and cooperative financial opportunities.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#membership" class="btn btn-gold">Become a Member</a>
+                            <a href="#about" class="btn btn-outline">Discover More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="hero-slide">
+                    <div class="hero-content">
+                        <span class="eyebrow">SAVE WITH CONFIDENCE</span>
+                        <h1>Your Savings. <span>Your Financial Future.</span></h1>
+                        <p>Build a stronger financial foundation through consistent savings and cooperative support.</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-gold">Explore Our Services</a>
+                            <a href="#contact" class="btn btn-outline">Contact Us</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="hero-slide">
+                    <div class="hero-content">
+                        <span class="eyebrow">GROW TOGETHER</span>
+                        <h1>Together We Build. <span>Together We Prosper.</span></h1>
+                        <p>Join a community committed to financial growth, mutual support and shared opportunities.</p>
+                        <div class="hero-buttons">
+                            <a href="#membership" class="btn btn-gold">Join Magnifiers</a>
+                            <a href="#about" class="btn btn-outline">About Us</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <button class="hero-arrow prev" id="heroPrev" aria-label="Previous slide">&#10094;</button>
+            <button class="hero-arrow next" id="heroNext" aria-label="Next slide">&#10095;</button>
+
+            <div class="hero-dots" id="heroDots">
+                <button class="hero-dot active" aria-label="Go to slide 1"></button>
+                <button class="hero-dot" aria-label="Go to slide 2"></button>
+                <button class="hero-dot" aria-label="Go to slide 3"></button>
+            </div>
+        </section>
+
+        <section class="intro-strip">
+            <div>
+                <span class="eyebrow">OUR COMMITMENT</span>
+                <h2>Financial growth is stronger when we grow together.</h2>
+            </div>
+            <a href="#membership" class="btn btn-dark">Get Started</a>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+                    alt="People working together">
+                <div class="image-caption">
+                    <strong>Stronger Together</strong>
+                    <span>Building a community of opportunity</span>
+                </div>
+            </div>
+
+            <div class="about-copy">
+                <span class="eyebrow">WHO WE ARE</span>
+                <h2>About <span>Magnifiers</span></h2>
+                <p>
+                    Magnifiers Multipurpose Cooperative Society is built around
+                    the values of cooperation, mutual support and financial
+                    empowerment. We aim to help members develop stronger
+                    financial habits and access cooperative opportunities.
+                </p>
+                <p>
+                    Through a culture of shared responsibility and transparency,
+                    we encourage members to work towards their financial goals
+                    together.
+                </p>
+
+                <div class="about-points">
+                    <div><span>✓</span> Member-focused services</div>
+                    <div><span>✓</span> A culture of saving</div>
+                    <div><span>✓</span> Cooperative support</div>
+                </div>
+
+                <a href="#services" class="btn btn-dark">Explore Our Services</a>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="section-heading light-heading">
+                <span class="eyebrow">OUR IMPACT</span>
+                <h2>Growing Through Cooperation</h2>
+                <p>Our cooperative journey is built on participation and shared progress.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <strong><span class="counter" data-target="8">0</span>+</strong>
+                    <span>Years of Service</span>
+                </div>
+                <div class="stat-item">
+                    <strong>₦<span class="counter" data-target="250">0</span>M+</strong>
+                    <span>Loans Disbursed</span>
+                </div>
+                <div class="stat-item">
+                    <strong><span class="counter" data-target="1250">0</span>+</strong>
+                    <span>Members</span>
+                </div>
+                <div class="stat-item">
+                    <strong>₦<span class="counter" data-target="180">0</span>M+</strong>
+                    <span>Member Savings</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services">
+            <div class="section-heading">
+                <span class="eyebrow">WHAT WE OFFER</span>
+                <h2>Our Cooperative Services</h2>
+                <p>Supporting members with practical financial opportunities.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">₦</div>
+                    <h3>Savings</h3>
+                    <p>Encouraging members to build consistent savings habits and strengthen their financial future.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">↗</div>
+                    <h3>Loans</h3>
+                    <p>Cooperative loan opportunities for eligible members, subject to society policies and approval.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">◎</div>
+                    <h3>Member Support</h3>
+                    <p>Creating a supportive community where members can work towards shared financial goals.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">◇</div>
+                    <h3>Dividends</h3>
+                    <p>Eligible members may receive dividends in accordance with the society's rules and decisions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="how-section">
+            <div class="section-heading light-heading">
+                <span class="eyebrow">GETTING STARTED</span>
+                <h2>How Membership Works</h2>
+                <p>A simple path to becoming part of our cooperative community.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>Apply</h3>
+                    <p>Complete the membership registration form on our website.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>Get Reviewed</h3>
+                    <p>Your application is reviewed by the cooperative administrator.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>Get Approved</h3>
+                    <p>Once approved, you can access your member dashboard.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">04</span>
+                    <h3>Stay Engaged</h3>
+                    <p>Follow your member records and participate in the cooperative.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="membership-section" id="membership">
+            <div>
+                <span class="eyebrow">BECOME PART OF US</span>
+                <h2>Your financial journey can start today.</h2>
+                <p>Register as a member or sign in to access your member dashboard.</p>
+            </div>
+            <div class="membership-actions">
+                <a href="member.html?register=1" class="btn btn-gold">Register Now</a>
+                <a href="member.html" class="btn btn-outline">Member Login</a>
+            </div>
+        </section>
+
+        <section class="research-section" id="research">
+
+            <div class="research-heading">
+                <span>WHAT WE DO</span>
+                <h2>Research, Innovation & Practical Development</h2>
+                <p>
+                    At Magnifiers, we believe in exploring opportunities,
+                    developing practical knowledge and embracing innovative
+                    ideas that contribute to economic growth and development.
+                    Our areas of interest include agriculture, agricultural
+                    production, Bitcoin research and live trading analysis.
+                </p>
+            </div>
+
+            <div class="research-grid">
+
+                <div class="research-card">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                        alt="Green agricultural farmland">
+
+                    <div class="research-content">
+                        <span class="research-tag">AGRICULTURAL DEVELOPMENT</span>
+
+                        <h3>Agricultural Research & Development</h3>
+
+                        <p>
+                            Magnifiers recognises agriculture as an important
+                            sector for economic development, food production
+                            and livelihood improvement. We are interested in
+                            researching agricultural opportunities, modern
+                            farming techniques and sustainable approaches
+                            that can improve productivity.
+                        </p>
+
+                        <p>
+                            Our agricultural research focuses on understanding
+                            crop production, soil management, seed selection,
+                            irrigation methods, pest and disease control,
+                            agricultural technology and effective farm
+                            management practices.
+                        </p>
+
+                        <p>
+                            We also explore ways of improving agricultural
+                            productivity, reducing unnecessary production costs
+                            and identifying opportunities within the agricultural
+                            value chain, including processing, storage,
+                            distribution and marketing of farm produce.
+                        </p>
+
+                        <p>
+                            Through continuous learning and practical research,
+                            Magnifiers seeks to identify productive agricultural
+                            opportunities and contribute to sustainable food
+                            production and agricultural development.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="research-card">
+                    <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=900"
+                        alt="Agricultural crops growing on a farm">
+
+                    <div class="research-content">
+                        <span class="research-tag">AGRICULTURAL PRACTICE</span>
+
+                        <h3>Practical Farming & Agricultural Operations</h3>
+
+                        <p>
+                            Beyond research, Magnifiers also has an interest
+                            in the practical application of agricultural
+                            knowledge. We believe that meaningful agricultural
+                            development requires more than theoretical
+                            understanding; it also involves practical
+                            experience and active participation.
+                        </p>
+
+                        <p>
+                            Our agricultural activities include exploring
+                            opportunities in crop cultivation, farm establishment,
+                            planting, farm maintenance, harvesting and other
+                            relevant agricultural operations.
+                        </p>
+
+                        <p>
+                            We are interested in learning and applying improved
+                            farming practices, understanding the requirements
+                            of different crops and identifying suitable methods
+                            for managing agricultural resources.
+                        </p>
+
+                        <p>
+                            We also recognise the importance of proper planning,
+                            effective use of farmland, access to agricultural
+                            inputs and responsible management of farm activities.
+                            These areas help us understand the challenges and
+                            opportunities associated with practical farming.
+                        </p>
+
+                        <p>
+                            Our aim is to encourage organically productive agricultural
+                            practices, explore viable farming opportunities
+                            and support the development of agriculture as
+                            an important economic activity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="research-card">
+                    <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=900"
+                        alt="Bitcoin cryptocurrency">
+
+                    <div class="research-content">
+                        <span class="research-tag">DIGITAL FINANCE & TECHNOLOGY</span>
+
+                        <h3>Bitcoin & Cryptocurrency Research</h3>
+
+                        <p>
+                            Magnifiers also explores developments in the
+                            cryptocurrency industry, with particular interest
+                            in Bitcoin and its role in the evolving digital
+                            financial ecosystem.
+                        </p>
+
+                        <p>
+                            Our research involves studying how Bitcoin works,
+                            the technology behind blockchain networks,
+                            cryptocurrency transactions, digital wallets
+                            and the factors that influence cryptocurrency
+                            market activities.
+                        </p>
+
+                        <p>
+                            We are interested in understanding cryptocurrency
+                            market behaviour, price movements, market demand,
+                            supply, volatility and the impact of global
+                            economic developments on digital assets.
+                        </p>
+
+                        <p>
+                            We also explore the opportunities and risks
+                            associated with cryptocurrency, including
+                            cybersecurity, digital asset protection,
+                            regulatory developments and responsible
+                            participation in the digital financial market.
+                        </p>
+
+                        <p>
+                            Through research and continuous learning,
+                            Magnifiers seeks to develop a better understanding
+                            of Bitcoin, blockchain innovation and the
+                            opportunities and challenges presented by
+                            emerging digital financial technologies.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="research-card">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900"
+                        alt="Financial market trading charts">
+
+                    <div class="research-content">
+                        <span class="research-tag">FINANCIAL MARKET ANALYSIS</span>
+
+                        <h3>Live Trading Research & Market Analysis</h3>
+
+                        <p>
+                            Magnifiers also researches live financial market
+                            activities, with interest in Bitcoin trading
+                            and the analysis of cryptocurrency price movements.
+                            We explore how digital asset markets operate
+                            and how market information can be used to
+                            understand changing market conditions.
+                        </p>
+
+                        <p>
+                            Our areas of research include live price monitoring,
+                            technical chart analysis, market trends, trading
+                            volume, support and resistance levels, market
+                            movements and other indicators used by traders
+                            to study financial markets.
+                        </p>
+
+                        <p>
+                            We also examine the influence of market news,
+                            investor behaviour, global economic events and
+                            market sentiment on cryptocurrency prices.
+                            Understanding these factors is important when
+                            evaluating possible market opportunities.
+                        </p>
+
+                        <p>
+                            Risk management is an important part of our
+                            trading research. We recognise the importance
+                            of understanding market volatility, protecting
+                            capital, setting appropriate risk limits and
+                            avoiding decisions based on emotions or
+                            unrealistic profit expectations.
+                        </p>
+
+                        <p>
+                            Through continuous observation, research and
+                            market analysis, Magnifiers aims to improve
+                            its understanding of live trading activities
+                            and the changing digital financial environment.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <h2>Let's Talk</h2>
+                <p>Have a question about membership or our services? Send us a message.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Magnifiers</h3>
+                    <p>Reach out to us for enquiries about membership, savings, loans and cooperative services.</p>
+
+                    <div class="contact-detail">
+                        <span>☎</span>
+                        <div><strong>WhatsApp / Phone</strong>
+                            <p>08023455066</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>⌖</span>
+                        <div><strong>Organisation</strong>
+                            <p>Magnifiers Multipurpose Cooperative Society</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" placeholder="Enter your name" required>
+
+                    <label for="contactEmail">Email Address</label>
+                    <input type="email" id="contactEmail" placeholder="Enter your email" required>
+
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject" placeholder="What is your enquiry about?" required>
+
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" rows="5" placeholder="Write your message..." required></textarea>
+
+                    <button class="btn btn-dark" type="submit">Send via WhatsApp</button>
+                    <p class="form-note">WhatsApp will open with your message ready to send.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <a href="#home" class="logo footer-logo">MAGNIFIERS<span>.</span></a>
+                <p>Building financial strength. Growing together.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <a href="member.html">Member Login</a>
+                <a href="admin.html">Administrator Access</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> Magnifiers Multipurpose Cooperative Society. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=10"></script>
+    <a href="https://wa.me/2348023455066?text=Hello%20Magnifiers%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+        class="floating-whatsapp" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat with Magnifiers on WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path fill="currentColor"
+                d="M16 .5C7.45.5.5 7.45.5 16c0 2.72.71 5.38 2.06 7.73L.4 31.5l8.01-2.1A15.43 15.43 0 0 0 16 31.5c8.55 0 15.5-6.95 15.5-15.5S24.55.5 16 .5zm0 28.2c-2.4 0-4.75-.65-6.79-1.89l-.49-.29-4.75 1.25 1.27-4.63-.32-.51A12.64 12.64 0 0 1 3.6 16C3.6 9.16 9.16 3.6 16 3.6S28.4 9.16 28.4 16 22.84 28.7 16 28.7zm6.93-9.47c-.38-.19-2.24-1.1-2.59-1.22-.35-.13-.6-.19-.85.19-.25.38-.98 1.22-1.2 1.47-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.05-1.88-1.13-1.01-1.89-2.25-2.11-2.63-.22-.38-.02-.59.17-.78.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.1-.19-.85-2.05-1.16-2.81-.3-.73-.62-.63-.85-.64h-.73c-.25 0-.66.09-1 .47-.35.38-1.32 1.29-1.32 3.15s1.35 3.66 1.54 3.91c.19.25 2.66 4.06 6.44 5.7.9.39 1.6.62 2.15.79.9.29 1.72.25 2.37.15.72-.11 2.24-.91 2.56-1.79.31-.88.31-1.63.22-1.79-.09-.16-.35-.25-.73-.44z" />
+        </svg>
+
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+</body>
+
+</html>

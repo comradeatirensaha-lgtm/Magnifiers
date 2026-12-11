@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#062b20">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Administrator | Magnifiers Multipurpose Cooperative Society</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="standalone-admin-page" data-page="admin">
+    <header class="standalone-admin-header">
+        <a href="index.html" class="logo">MAGNIFIERS<span>.</span></a>
+        <a href="index.html" class="standalone-admin-back">Back to website</a>
+    </header>
+
+    <main class="standalone-admin-main">
+        <div class="standalone-admin-title">
+            <span class="eyebrow">MAGNIFIERS MULTIPURPOSE COOPERATIVE SOCIETY</span>
+            <h1>Administrator Area</h1>
+        </div>
+
+        <div class="modal admin-modal">
+            <div id="adminLoginSection">
+                <div class="modal-heading">
+                    <span class="eyebrow">RESTRICTED AREA</span>
+                    <h2>Administrator Access</h2>
+                    <p>Sign in with your authorised administrator account.</p>
+                </div>
+
+                <form id="adminLoginForm" class="portal-form">
+                    <label for="adminEmail">Administrator Email</label>
+                    <input type="email" id="adminEmail" autocomplete="username" required>
+                    <label for="adminPassword">Password</label>
+                    <input type="password" id="adminPassword" autocomplete="current-password" required>
+                    <button type="submit" class="btn btn-dark full-btn">Access Dashboard</button>
+                    <p class="message" id="adminLoginMessage" role="status"></p>
+                </form>
+            </div>
+
+            <div id="adminPanel" class="hidden">
+                <div class="dashboard-heading">
+                    <div>
+                        <span class="eyebrow">MANAGEMENT AREA</span>
+                        <h2>Administrator Dashboard</h2>
+                    </div>
+                    <button class="btn btn-small btn-outline-dark" id="adminLogout">Logout</button>
+                </div>
+
+                <div class="dashboard-stats admin-stats">
+                    <div><span>Total Applications</span><strong id="adminTotalMembers">0</strong></div>
+                    <div><span>Pending</span><strong id="adminPendingMembers">0</strong></div>
+                    <div><span>Approved</span><strong id="adminApprovedMembers">0</strong></div>
+                </div>
+
+                <div class="admin-block">
+                    <h3>Member Applications</h3>
+                    <div id="pendingMembersList" class="pending-list"></div>
+                </div>
+
+                <div class="admin-block">
+                    <h3>Add Member Financial Record</h3>
+                    <form id="recordForm" class="portal-form">
+                        <label for="adminMemberSelect">Select Approved Member</label>
+                        <select id="adminMemberSelect" required>
+                            <option value="">Choose a member</option>
+                        </select>
+
+                        <div id="selectedMemberInfo" class="selected-member-info"></div>
+
+                        <label for="recordType">Record Type</label>
+                        <select id="recordType" required>
+                            <option value="savings">Savings</option>
+                            <option value="loans">Loan</option>
+                            <option value="dividends">Dividend</option>
+                        </select>
+
+                        <label for="recordAmount">Amount (₦)</label>
+                        <input type="number" id="recordAmount" min="1" step="0.01" required>
+
+                        <label for="recordDescription">Description</label>
+                        <input type="text" id="recordDescription" placeholder="e.g. Monthly contribution" required>
+
+                        <label for="recordDate">Date</label>
+                        <input type="date" id="recordDate" required>
+
+                        <button type="submit" class="btn btn-dark full-btn">Save Member Record</button>
+                        <p class="message" id="recordMessage" role="status"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="standalone-admin-footer">
+        <p>© Magnifiers Multipurpose Cooperative Society. Administrator access.</p>
+    </footer>
+
+    <script src="script.js?v=10"></script>
+</body>
+
+</html>

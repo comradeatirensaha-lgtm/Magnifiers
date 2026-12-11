@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#062b20">
+    <title>Member Portal | Magnifiers Multipurpose Cooperative Society</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="standalone-member-page" data-page="member">
+    <header class="standalone-member-header">
+        <a href="index.html" class="logo">MAGNIFIERS<span>.</span></a>
+        <a href="index.html" class="standalone-member-back">Back to website</a>
+    </header>
+
+    <main class="standalone-member-main">
+        <div class="standalone-member-title">
+            <span class="eyebrow">MAGNIFIERS MULTIPURPOSE COOPERATIVE SOCIETY</span>
+            <h1>Member Portal</h1>
+        </div>
+
+        <div class="modal portal-modal">
+            <div id="authSection">
+                <div class="modal-heading">
+                    <span class="eyebrow">MEMBER AREA</span>
+                    <h2>Member Portal</h2>
+                    <p>Sign in or create your member account.</p>
+                </div>
+
+                <div class="auth-tabs">
+                    <button class="auth-tab active" id="loginTab">Login</button>
+                    <button class="auth-tab" id="signupTab">Register</button>
+                </div>
+
+                <form id="loginForm" class="portal-form">
+                    <label for="loginEmail">Email Address</label>
+                    <input type="email" id="loginEmail" required>
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required>
+                    <button class="btn btn-dark full-btn" type="submit">Login</button>
+                    <p class="switch-auth">Don't have an account? <button type="button" id="goSignup">Register
+                            here</button></p>
+                </form>
+
+                <form id="signupForm" class="portal-form hidden">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required>
+
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" required>
+
+                    <label for="signupPhone">Phone Number</label>
+                    <input type="tel" id="signupPhone" required>
+
+                    <label for="signupPassword">Create Password</label>
+                    <input type="password" id="signupPassword" minlength="6" required>
+
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" minlength="6" required>
+
+                    <button class="btn btn-dark full-btn" type="submit">Submit Registration</button>
+                    <p class="switch-auth">Already registered? <button type="button" id="goLogin">Login here</button>
+                    </p>
+                </form>
+
+                <p class="message" id="authMessage" role="status"></p>
+            </div>
+
+            <div id="dashboardSection" class="hidden">
+                <div class="dashboard-heading">
+                    <div>
+                        <span class="eyebrow">MEMBER DASHBOARD</span>
+                        <h2>Welcome, <span id="memberName"></span></h2>
+                    </div>
+                    <button class="btn btn-small btn-outline-dark" id="logoutBtn">Logout</button>
+                </div>
+
+                <div class="member-details">
+                    <p><strong>Membership ID:</strong> <span id="displayMembership"></span></p>
+                    <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+                    <p><strong>Phone:</strong> <span id="displayPhone"></span></p>
+                    <p><strong>Membership Status:</strong> <span id="displayStatus"></span></p>
+                </div>
+
+                <div id="pendingNotice" class="notice">
+                    Your application is awaiting administrator approval. Your member records will appear here after
+                    approval.
+                </div>
+
+                <div id="rejectedNotice" class="notice rejected-notice hidden">
+                    Your application has not been approved. Please contact the cooperative for more information.
+                </div>
+
+                <div id="memberRecords" class="hidden">
+                    <div class="dashboard-stats">
+                        <div><span>Total Savings</span><strong id="savingsAmount">₦0</strong></div>
+                        <div><span>Total Loans</span><strong id="loanAmount">₦0</strong></div>
+                        <div><span>Total Dividends</span><strong id="dividendAmount">₦0</strong></div>
+                    </div>
+
+                    <div class="history-grid">
+                        <div class="history-card">
+                            <h3>Savings History</h3>
+                            <div id="savingsHistory"></div>
+                        </div>
+                        <div class="history-card">
+                            <h3>Loan History</h3>
+                            <div id="loanHistory"></div>
+                        </div>
+                        <div class="history-card">
+                            <h3>Dividend History</h3>
+                            <div id="dividendHistory"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="standalone-member-footer">
+        <p>© Magnifiers Multipurpose Cooperative Society. Member access.</p>
+    </footer>
+
+    <script src="script.js?v=10"></script>
+</body>
+
+</html>
